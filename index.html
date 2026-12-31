@@ -1,21 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>  
-<link rel="stylesheet" href="styles.css">
-<body>
-   <a href="https://ejemplo.com">MAREA</a>
-    <nav>
-    <ul>
-
-        <li><a>Personajes</a></li>
-        <li><a>El mundo</a></li>
-        <li><a>Lugares</a></li>
-        <li><a>Reservar</a></li>
-    </ul>
-</nav>
-</body>
+<html lang="es">
+    <head>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>  
+    <body>
+        <!-- HEADER -->
+        <div class="background">
+            <header class="header padding__hor">
+                <a class="logo" href="/">MAREA</a>
+                <nav>
+                    <ul class="header__nav">
+                        <li>
+                            <a href="/">Personajes</a>
+                        </li>
+                        <li>
+                            <a href="/">El mundo</a>
+                        </li>
+                        <li>
+                            <a href="/">Lugares</a>
+                        </li>
+                        <li>
+                            <a href="/">Reservar</a>
+                        </li>
+                    </ul>
+                </nav>
+            </header>
+            <!-- HERO -->
+            <section class="padding__ver padding__hor">
+                <span class="hero__pill">Llega el 12 de Marzo de 2027</span>
+                <h1 class="hero__heading">MAREA</h1>
+                <p class="hero__p fonts__large">Un archipiélago que se hunde un poco más cada noche. Cuatro supervivientes, un faro apagado y una sola marea para salir de allí.</p>
+                <div class="hero__container">
+                    <button class="cta">Resérvalo ya</button> 
+                    <button class="cta cta--secondary">Ver el tráiler</button>
+                </div>
+                <p class="fonts__large hero__p__secondary">Maqueta para clase: juego e ilustraciones inventados.</p>
+            </section>
+        </div>
+        <!-- CARDS -->
+         <h2 class="fonts__large card__title padding__hor">Los cuatro de la isla</h2>
+         <section class= "character__fullcard">
+                <img src="/pictures/imagen-nadia.png" class="card__info__image">
+                <div class="character__info">
+                    <h3 class="padding__hor h3__title">Nadia</h3>
+                    <p class="padding__hor h3__p">Farera. Conoce cada roca del canal.</p>
+                </div>
+        </section>
+        <section class="character__fullcard">
+                <img src="/pictures/imagen-bruno.png" class="card__info__image">
+                <div class="character__info">
+                    <h3 class="padding__hor h3__title">Bruno</h3>
+                    <p class="padding__hor h3__p">Pescador. Nunca vuelve sin algo.</p>
+                </div>
+        </section>
+        <section class="character__fullcard">
+                <img src="/pictures/imagen-lis.png" class="card__info__image">
+                <div class="character__info">
+                    <h3 class="padding__hor h3__title">Lis</h3>
+                    <p class="padding__hor h3__p">Cartógrafa. Dibuja islas que aún no existen.</p>
+                </div>
+        </section>
+        <section class="character__fullcard">
+                <img src="/pictures/imagen-el-viejo.png" class="card__info__image">
+                <div class="character__info">
+                    <h3 class="padding__hor h3__title">El viejo</h3>
+                    <p class="padding__hor h3__p">Nadie sabe cuánto lleva allí.</p>
+                </div>
+        </section>
+        <section>
+            <div>
+                <h4 class="h4__title padding__hor">Un mundo que cambia con el agua</h4>
+                <p class="padding__hor fonts__large h4__text">Cada noche sube la marea y el mapa ya no es el mismo. Los caminos de ayer son hoy canales, y las islas pequeñas desaparecen para siempre.</p>
+                <p class="padding__hor fonts__large h4__text h4__text__padding">Planifica tus rutas, repara el faro y decide a quién salvas antes del amanecer.</p>
+            </div>
+            <div class="numbers__container padding__hor">
+                <div>
+                    <p>27</p>
+                    <p>islas</p>
+                </div>
+                <div>
+                    <p>4</p>
+                    <p>personajes</p>
+                </div>
+                <div><p>1</p>
+                <p>faro</p></div>
+            
+            </div>
+            <img src="/pictures/Imagen faro.png" class="img__lighthouse">
+        </section>
+    </body>
 </html>

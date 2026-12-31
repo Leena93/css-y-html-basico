@@ -1,18 +1,269 @@
 
-body
-a {
-    background-color: #3A2030;
-    padding: 20px;
+html {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.6;
     color: #F4E6CF;
+    background-color: #4a6c7f;
+    
+
+}
+
+/* --- RESETS --- */
+body {
+    margin: 0;
+}
+a {
+    text-decoration: none;
+    color: #F4E6CF;
+    display: inline-flex;
+}
+
+ul {
+    padding: 0; 
+    margin: 0;
+}
+
+li {
+    color: #F4E6CF;
+    list-style-type: none;
+}
+
+h1 { 
+    font-size: 5.5rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: "Big Shoulders", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    line-height: 1.05;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+    margin: 0;
+}
+
+button {
+    border: none;
+    font: inherit;
+
+}
+/* --- TYPOGRAPHY --- */ 
+.fonts__large {
+    font-size: 1.2rem;
+}
+/* --- UTILITIES --- */ 
+.padding__ver {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+.padding__hor {
+    padding-right: 1.25rem;
+    padding-left: 1.25rem;
+}
+/* --- CONTENT --- */
+/* logo */
+.logo {
+    font-family: "Big Shoulders", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 2rem;
+    padding-bottom: 0.95rem;
+}
+
+/* header */ 
+.header__nav {
+    display: flex;
+    column-gap: 1.5rem; 
+    row-gap: 0.5rem;
+    flex-wrap: wrap;
+    font-weight: 600;
+}
+
+.header {
+    padding-bottom: 1.25rem;
+    padding-top: 1.25rem;
+}
+
+/* hero */
+.hero__pill {
+    background-color: #F4E6CF;
+    color: #0C1F29;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: 100px;
+    margin-bottom: 1rem;
+    display: inline-flex;
+}
+
+.hero__heading {
+    padding-bottom: 1rem;
+}
+
+.hero__container  {
+    display: flex;
+    gap: 1rem;
+}
+
+
+.hero__p {
+    padding-bottom: 2rem;
+}
+.hero__p__secondary {
+    color: #8FB0B8;
+}
+/* cta */
+.cta {
+    padding: 0.75rem 1.6rem;
+    border-radius: 100px;
+    background-color: #FF6B4A;
+    font-weight: 600;
+}
+
+.cta--secondary {
+    color: #F4E6CF;
+    background-color: transparent;
+    border: 2px solid #F4E6CF;
+}
+.background {
+    background:
+        linear-gradient(
+            to bottom,
+            rgb(12 31 41 / 15% ) 0%,
+            rgb(12 31 41 / 80%) 100%
+        ),
+        url(/pictures/header-picture.png);
+    background-repeat: no-repeat;
+    background-size: cover;
     
 }
 
- ul {
-    display: flex;
-    gap: 1rem;
-    nav:
-  }
-  
-  li {
+.card__title {
+    padding-top: 5rem;
+    padding-bottom: 1rem;
     color: #F4E6CF;
-  }
+    line-height: 1.05;
+    font-family: "Big Shoulders", sans-serif;
+    font-weight: 900;
+    font-size: 2.75rem;
+}
+
+.h3__title {
+    font-size: 2rem;
+    line-height: 1.05;
+    
+    
+}
+.h3__p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    padding-bottom: 0.95rem;
+}
+/* .card__info {
+    background:
+        linear-gradient(
+            to bottom,
+            rgb(12 31 41 / 15% ) 0%,
+            rgb(12 31 41 / 80%) 100%
+        ),
+        url(/pictures/imagen-nadia.png) ;
+    background-repeat: no-repeat;
+    background-origin: border-box;
+    background-size: cover;
+    padding-left: 1.25rem;    
+    padding-right: 1.25rem;
+     */
+/* } */
+.card__info__image {
+    mask-image: 
+        linear-gradient(
+            to bottom,
+                rgb(12 31 41 / 15% ) 0%,
+                rgb(12 31 41 / 80%) 100% 
+        );
+    padding-left: 1.25rem;    
+    padding-right: 1.25rem;
+    border-radius: 2.25rem;
+        
+     }
+     
+    .character__info {
+        position: absolute;
+        bottom: 16px;
+        left: 16px;
+        padding: 8px 12px;
+    }
+    .character__fullcard {
+        padding-bottom: 1rem;
+        position: relative;
+       
+    }
+    .h4__title {
+    font-size: 2rem;
+    line-height: 1.05;
+    color:#0C1F29;
+    padding-bottom: 1rem;
+    }
+    .h4__text {
+        color: #040C10;
+        padding-bottom: 1rem;
+    }
+    .h4__text__padding {
+        padding-bottom: 2rem;
+    }
+    .numbers__container {
+        display: flex;
+        gap: 2rem;
+        padding-bottom: 2.5rem;
+    }
+    .img__lighthouse {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+        padding-bottom: 5rem;
+    }
+    
+    /* min-height: 26rem;
+    min-width: 22.5rem; */
+    
+
+
+
+
+
+/* .background-global {
+    background:
+        linear-gradient(
+            to bottom,
+            rgb(12 31 41 / 15% ) 0%,
+            rgb(12 31 41 / 80%) 100%
+        );
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+.background-url-1 {
+    background:
+        url(/nadia.png);
+}
+
+.background-url-2 {
+    background:
+        url(/bruno.png);
+}
+//copiar y pegar normal, con los diferentes nombres */
