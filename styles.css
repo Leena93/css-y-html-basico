@@ -6,7 +6,7 @@ html {
     font-style: normal;
     line-height: 1.6;
     color: #F4E6CF;
-    background-color: #4a6c7f;
+    background-color: #0C1F29;
     
 
 }
@@ -147,7 +147,7 @@ button {
             rgb(12 31 41 / 15% ) 0%,
             rgb(12 31 41 / 80%) 100%
         ),
-        url(/pictures/header-picture.png);
+        url(./pictures/header-picture.png);
     background-repeat: no-repeat;
     background-size: cover;
     
@@ -198,7 +198,7 @@ button {
         );
     padding-left: 1.25rem;    
     padding-right: 1.25rem;
-    border-radius: 2.25rem;
+    /* border-radius: 2.25rem; */
         
      }
      
@@ -218,6 +218,7 @@ button {
     line-height: 1.05;
     color:#0C1F29;
     padding-bottom: 1rem;
+    padding-top: 5rem;
     }
     .h4__text {
         color: #040C10;
@@ -235,11 +236,62 @@ button {
         padding-left: 1.25rem;
         padding-right: 1.25rem;
         padding-bottom: 5rem;
-    }
+        border-radius: 16px;
     
+    }
+    .numbers__styles {
+      font-size: 3rem;
+      font-family: "Big Shoulders", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 700;
+      font-style: normal;
+      line-height: 1;
+      color: #d9482B;
+    }
+    .p__styles {
+      font-size: 1rem;
+      line-height: 1.6;
+      color:#0C1F29;
+      font-family: "Inter", sans-serif;
+
+    }
+    .background__style1 {
+      background-color: #F4E6CF;
+    }
     /* min-height: 26rem;
     min-width: 22.5rem; */
-    
+    .h4__quote {
+      font-family: "Big Shoulders", sans-serif;
+      font-weight: 700;
+      font-size: 2.5rem;
+      line-height: 1.15;
+      color: #F4E6CF;
+      padding-top: 9rem;
+      text-align: center;
+    }
+    .h4__quote__name {
+     font-family: "Inter", sans-serif; 
+     font-weight: 700;
+     font-size: 1rem;
+     line-height: 1.15;
+     color:#F4E6CF;
+     /* padding-right: 9.3rem;
+     padding-left: 9.3rem; */
+     padding-bottom: 9rem;
+     text-align: center;
+    }
+
+    .background2 {
+    background:
+        linear-gradient(
+            to bottom,
+            rgb(12 31 41 / 15% ) 0%,
+            rgb(12 31 41 / 80%) 100%
+        ),
+        url(./pictures/imagen-stormy-sky.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
 
 
 
